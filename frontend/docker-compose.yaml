@@ -10,7 +10,7 @@
 services:
   # meta
   traefik:
-    image: traefik:3.7
+    image: traefik:v3.8
     command:
       # - --configFile=/config/traefik.old.toml
       # - --accessLog.filePath=/var/log/access.log
